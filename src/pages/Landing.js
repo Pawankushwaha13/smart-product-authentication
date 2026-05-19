@@ -1421,7 +1421,7 @@ function Landing() {
     <div className={`min-h-screen antialiased overflow-x-hidden transition-colors duration-300 ${theme.page}`}>
       <nav className={`fixed top-0 z-50 w-full px-5 lg:px-10 py-4 transition-all duration-300 ${navClass}`}>
         <div className="max-w-7xl mx-auto flex items-center justify-between">
-          <a href="#" className="flex items-center gap-3">
+          <a href="/" className="flex items-center gap-3">
             <div className="w-11 h-11 rounded-2xl bg-blue-600 flex items-center justify-center shadow-sm">
               <FaShieldAlt className="text-white text-lg" />
             </div>
@@ -2091,13 +2091,13 @@ function Landing() {
           <div>
             <h3 className="text-white font-bold text-lg mb-4">Follow</h3>
             <div className="flex gap-3">
-              <a href="#" className="w-11 h-11 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center text-slate-300 hover:text-white hover:bg-white/10 transition-all">
+              <a href="/" className="w-11 h-11 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center text-slate-300 hover:text-white hover:bg-white/10 transition-all">
                 <FaTwitter />
               </a>
-              <a href="#" className="w-11 h-11 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center text-slate-300 hover:text-white hover:bg-white/10 transition-all">
+              <a href="/" className="w-11 h-11 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center text-slate-300 hover:text-white hover:bg-white/10 transition-all">
                 <FaLinkedin />
               </a>
-              <a href="#" className="w-11 h-11 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center text-slate-300 hover:text-white hover:bg-white/10 transition-all">
+              <a href="/" className="w-11 h-11 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center text-slate-300 hover:text-white hover:bg-white/10 transition-all">
                 <FaGithub />
               </a>
             </div>
