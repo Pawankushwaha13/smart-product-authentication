@@ -5,7 +5,8 @@ A full-stack smart authentication system developed to detect counterfeit product
 This project combines Android development, web technologies, and cloud database services to create a modern product verification platform.
 
 ---
-
+PROJECT LIVE DEMO - https://smart-product-authentication-cv3b.vercel.app/
+ 
 # 📌 Problem Statement
 
 Counterfeit and duplicate products are increasing rapidly in industries such as:
